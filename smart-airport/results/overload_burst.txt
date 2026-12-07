@@ -1,0 +1,60 @@
+## burst=0 sched=fixed
+T1 FlightMonitor   P=100  D=100 ms  jobs=   30  C_moy=  1.72 C_max=  5.68  R_moy=   1.72 R_max=   5.68  dépassements=0
+T2 PassengerMon    P=500  D=500 ms  jobs=    6  C_moy=  4.00 C_max=  4.01  R_moy=   4.00 R_max=   4.01  dépassements=0
+T3 AIPredictor     P=spor D=200 ms  jobs=    3  C_moy=  3.00 C_max=  3.01  R_moy=   7.58 R_max=  10.58  dépassements=0
+T4 Decision        P=spor D=100 ms  jobs=    3  C_moy= 10.09 C_max= 12.13  R_moy=  18.27 R_max=  30.31  dépassements=0
+Événement->décision : n=3 moyenne=28.86 ms max=40.91 ms
+## burst=0 sched=ai
+T1 FlightMonitor   P=100  D=100 ms  jobs=   31  C_moy=  1.64 C_max=  3.14  R_moy=   1.64 R_max=   3.14  dépassements=0
+T2 PassengerMon    P=500  D=500 ms  jobs=    6  C_moy=  4.00 C_max=  4.02  R_moy=   4.00 R_max=   4.02  dépassements=0
+T3 AIPredictor     P=spor D=200 ms  jobs=    3  C_moy=  3.01 C_max=  3.02  R_moy=   7.96 R_max=  10.97  dépassements=0
+T4 Decision        P=spor D=100 ms  jobs=    3  C_moy= 10.09 C_max= 12.14  R_moy=  22.26 R_max=  30.33  dépassements=0
+Événement->décision : n=3 moyenne=33.24 ms max=41.30 ms
+## burst=10 sched=fixed
+T1 FlightMonitor   P=100  D=100 ms  jobs=   31  C_moy=  1.59 C_max=  1.68  R_moy=   1.59 R_max=   1.68  dépassements=0
+T2 PassengerMon    P=500  D=500 ms  jobs=    6  C_moy=  4.01 C_max=  4.01  R_moy=   4.01 R_max=   4.01  dépassements=0
+T3 AIPredictor     P=spor D=200 ms  jobs=   13  C_moy=  3.00 C_max=  3.02  R_moy=  22.91 R_max=  40.91  dépassements=0
+T4 Decision        P=spor D=100 ms  jobs=   13  C_moy=  6.94 C_max= 12.14  R_moy=  52.95 R_max=  90.35  dépassements=0
+Événement->décision : n=13 moyenne=93.89 ms max=131.29 ms
+## burst=10 sched=ai
+T1 FlightMonitor   P=100  D=100 ms  jobs=   30  C_moy=  1.81 C_max=  5.12  R_moy=   1.81 R_max=   5.12  dépassements=0
+T2 PassengerMon    P=500  D=500 ms  jobs=    6  C_moy=  4.00 C_max=  4.01  R_moy=   4.00 R_max=   4.01  dépassements=0
+T3 AIPredictor     P=spor D=200 ms  jobs=   13  C_moy=  3.00 C_max=  3.01  R_moy=  23.13 R_max=  41.13  dépassements=0
+T4 Decision        P=spor D=100 ms  jobs=   13  C_moy=  6.94 C_max= 12.14  R_moy=  53.91 R_max=  90.39  dépassements=0
+Événement->décision : n=13 moyenne=95.05 ms max=131.53 ms
+## burst=20 sched=fixed
+T1 FlightMonitor   P=100  D=100 ms  jobs=   30  C_moy=  1.77 C_max=  6.33  R_moy=   1.77 R_max=   6.33  dépassements=0
+T2 PassengerMon    P=500  D=500 ms  jobs=    6  C_moy=  4.00 C_max=  4.01  R_moy=   4.00 R_max=   4.01  dépassements=0
+T3 AIPredictor     P=spor D=200 ms  jobs=   23  C_moy=  3.00 C_max=  3.02  R_moy=  37.89 R_max=  70.89  dépassements=0
+T4 Decision        P=spor D=100 ms  jobs=   23  C_moy=  7.06 C_max= 12.15  R_moy=  85.99 R_max= 162.47  dépassements=9
+Événement->décision : n=23 moyenne=156.91 ms max=233.38 ms
+## burst=20 sched=ai
+T1 FlightMonitor   P=100  D=100 ms  jobs=   31  C_moy=  1.85 C_max=  5.53  R_moy=   1.85 R_max=   5.53  dépassements=0
+T2 PassengerMon    P=500  D=500 ms  jobs=    6  C_moy=  4.00 C_max=  4.01  R_moy=   4.00 R_max=   4.01  dépassements=0
+T3 AIPredictor     P=spor D=200 ms  jobs=   23  C_moy=  3.00 C_max=  3.02  R_moy=  37.97 R_max=  70.98  dépassements=0
+T4 Decision        P=spor D=100 ms  jobs=   23  C_moy=  7.06 C_max= 12.16  R_moy=  94.79 R_max= 162.36  dépassements=11
+Événement->décision : n=23 moyenne=165.83 ms max=233.40 ms
+## burst=40 sched=fixed
+T1 FlightMonitor   P=100  D=100 ms  jobs=   30  C_moy=  1.61 C_max=  1.86  R_moy=   1.61 R_max=   1.86  dépassements=0
+T2 PassengerMon    P=500  D=500 ms  jobs=    6  C_moy=  4.00 C_max=  4.01  R_moy=   4.00 R_max=   4.01  dépassements=0
+T3 AIPredictor     P=spor D=200 ms  jobs=   43  C_moy=  3.00 C_max=  3.01  R_moy=  73.64 R_max= 136.62  dépassements=0
+T4 Decision        P=spor D=100 ms  jobs=   43  C_moy=  6.70 C_max= 12.14  R_moy= 153.38 R_max= 288.47  dépassements=29
+Événement->décision : n=43 moyenne=290.03 ms max=425.12 ms
+## burst=40 sched=ai
+T1 FlightMonitor   P=100  D=100 ms  jobs=   30  C_moy=  1.60 C_max=  1.73  R_moy=   1.60 R_max=   1.73  dépassements=0
+T2 PassengerMon    P=500  D=500 ms  jobs=    6  C_moy=  4.00 C_max=  4.02  R_moy=   4.00 R_max=   4.02  dépassements=0
+T3 AIPredictor     P=spor D=200 ms  jobs=   43  C_moy=  3.00 C_max=  3.03  R_moy=  70.54 R_max= 133.55  dépassements=0
+T4 Decision        P=spor D=100 ms  jobs=   43  C_moy=  6.70 C_max= 12.16  R_moy= 161.00 R_max= 288.41  dépassements=32
+Événement->décision : n=43 moyenne=294.60 ms max=422.00 ms
+## burst=80 sched=fixed
+T1 FlightMonitor   P=100  D=100 ms  jobs=   30  C_moy=  2.09 C_max=  5.59  R_moy=   2.09 R_max=   5.59  dépassements=0
+T2 PassengerMon    P=500  D=500 ms  jobs=    6  C_moy=  4.01 C_max=  4.02  R_moy=   4.01 R_max=   4.02  dépassements=0
+T3 AIPredictor     P=spor D=200 ms  jobs=   83  C_moy=  3.01 C_max=  3.53  R_moy= 128.37 R_max= 251.77  dépassements=18
+T4 Decision        P=spor D=100 ms  jobs=   83  C_moy=  6.76 C_max= 13.53  R_moy= 275.30 R_max= 503.85  dépassements=69
+Événement->décision : n=83 moyenne=483.03 ms max=755.62 ms
+## burst=80 sched=ai
+T1 FlightMonitor   P=100  D=100 ms  jobs=   31  C_moy=  1.71 C_max=  3.97  R_moy=   1.71 R_max=   3.97  dépassements=0
+T2 PassengerMon    P=500  D=500 ms  jobs=    7  C_moy=  4.05 C_max=  4.31  R_moy=   4.05 R_max=   4.31  dépassements=0
+T3 AIPredictor     P=spor D=200 ms  jobs=   83  C_moy=  3.00 C_max=  3.02  R_moy= 130.05 R_max= 253.15  dépassements=18
+T4 Decision        P=spor D=100 ms  jobs=   83  C_moy=  6.73 C_max= 12.14  R_moy= 296.04 R_max= 558.45  dépassements=73
+Événement->décision : n=83 moyenne=505.17 ms max=754.50 ms

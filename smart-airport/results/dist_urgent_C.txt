@@ -1,0 +1,15 @@
+== AI Smart Airport | ordonnancement décision = IA (risque) | IA = nœud B distant | mode = distribué | burst=0 hogs=0 ==
+   827.92 ms [10h04] T0 porte G12 INDISPONIBLE (traitement immédiat)
+   831.38 ms [10h04] T3 IA TU702 : risque correspondance = 20 % (3.23 ms)
+   834.63 ms [10h04] T3 IA TU703 : risque correspondance = 67 % (3.25 ms)
+   837.74 ms [10h04] T3 IA TU701 : risque correspondance = 81 % (3.11 ms)
+   849.91 ms [10h04] T4 DÉCISION TU701 -> porte G15, priorité HAUTE | événement->décision = 22.04 ms
+   862.12 ms [10h04] T4 DÉCISION TU703 -> porte G18 + bus, priorité HAUTE | événement->décision = 34.25 ms
+   868.15 ms [10h04] T4 DÉCISION TU702 -> porte STAND + bus, priorité normale | événement->décision = 40.30 ms
+---- statistiques (ms) | politique Linux = SCHED_OTHER ----
+T1 FlightMonitor   P=100  D=100 ms  jobs=   41  C_moy=  1.60 C_max=  1.75  R_moy=   1.60 R_max=   1.75  dépassements=0
+T2 PassengerMon    P=500  D=500 ms  jobs=    9  C_moy=  4.17 C_max=  5.52  R_moy=   4.17 R_max=   5.52  dépassements=0
+T3 AIPredictor     P=spor D=200 ms  jobs=    3  C_moy=  3.19 C_max=  3.25  R_moy=   6.72 R_max=   9.88  dépassements=0
+T4 Decision        P=spor D=100 ms  jobs=    3  C_moy= 10.09 C_max= 12.13  R_moy=  22.31 R_max=  30.41  dépassements=0
+Événement->décision : n=3 moyenne=32.19 ms max=40.30 ms
+État final des portes : G10=TU300 G12=HS G15=TU701 G18=TU703 G20=AF1084 G22=LH331

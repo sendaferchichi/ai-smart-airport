@@ -1,0 +1,18 @@
+(fenêtre lecture->écriture = 50 us)
+=== Exp.1 : 2 vols, portes libres G12/G15/G18, 1000 essais ===
+  SANS synchronisation
+    essai #1 : TU701->G12 TU702->G12
+    -> double allocation : 998 / 1000 (99.8 %)
+  AVEC sémaphore + mutex
+    essai #1 : TU701->G15 TU702->G12
+    -> double allocation : 0 / 1000 (0.0 %)
+=== Exp.2 : 8 vols, 3 portes libres, 1000 essais ===
+  SANS synchronisation
+    essai #1 : TU701->G12 TU702->G12 TU703->G12 TU704->G12 TU705->G12 TU706->G12 TU707->G12 TU708->G12
+    -> essais incohérents : 1000 / 1000 (100.0 %), sur-allocation : 1000
+  AVEC sémaphore + mutex
+    essai #1 : TU701->aucune TU702->aucune TU703->G18 TU704->G15 TU705->aucune TU706->aucune TU707->aucune TU708->G12
+    -> essais incohérents : 0 / 1000 (0.0 %), sur-allocation : 0
+=== Exp.3 : 12 groupes de passagers, 5 bus ===
+  SANS sémaphore:       bus utilisés simultanément (max) = 12 / 5   durée = 20.4 ms
+  AVEC sémaphore(5):    bus utilisés simultanément (max) =  5 / 5   durée = 60.6 ms

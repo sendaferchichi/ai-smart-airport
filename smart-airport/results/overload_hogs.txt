@@ -1,0 +1,24 @@
+## hogs=0
+T1 FlightMonitor   P=100  D=100 ms  jobs=   31  C_moy=  1.62 C_max=  2.42  R_moy=   1.62 R_max=   2.42  dépassements=0
+T2 PassengerMon    P=500  D=500 ms  jobs=    6  C_moy=  4.00 C_max=  4.02  R_moy=   4.00 R_max=   4.02  dépassements=0
+T3 AIPredictor     P=spor D=200 ms  jobs=    3  C_moy=  3.01 C_max=  3.03  R_moy=   7.72 R_max=  10.72  dépassements=0
+T4 Decision        P=spor D=100 ms  jobs=    3  C_moy= 10.09 C_max= 12.14  R_moy=  22.27 R_max=  30.34  dépassements=0
+Événement->décision : n=3 moyenne=33.00 ms max=41.06 ms
+## hogs=2
+T1 FlightMonitor   P=100  D=100 ms  jobs=   31  C_moy=  3.40 C_max=  9.03  R_moy=   3.40 R_max=   9.03  dépassements=0
+T2 PassengerMon    P=500  D=500 ms  jobs=    7  C_moy=  6.23 C_max=  9.17  R_moy=   6.23 R_max=   9.17  dépassements=0
+T3 AIPredictor     P=spor D=200 ms  jobs=    3  C_moy=  3.43 C_max=  4.27  R_moy=   8.63 R_max=  12.06  dépassements=0
+T4 Decision        P=spor D=100 ms  jobs=    3  C_moy= 12.30 C_max= 15.97  R_moy=  26.30 R_max=  36.98  dépassements=0
+Événement->décision : n=3 moyenne=38.38 ms max=49.05 ms
+## hogs=4
+T1 FlightMonitor   P=100  D=100 ms  jobs=   31  C_moy=  4.60 C_max=  8.30  R_moy=   4.60 R_max=   8.30  dépassements=0
+T2 PassengerMon    P=500  D=500 ms  jobs=    7  C_moy=  6.16 C_max=  9.97  R_moy=   6.16 R_max=   9.97  dépassements=0
+T3 AIPredictor     P=spor D=200 ms  jobs=    3  C_moy=  3.62 C_max=  4.85  R_moy=  13.26 R_max=  16.88  dépassements=0
+T4 Decision        P=spor D=100 ms  jobs=    3  C_moy= 17.32 C_max= 23.99  R_moy=  39.00 R_max=  61.00  dépassements=0
+Événement->décision : n=3 moyenne=61.88 ms max=77.89 ms
+## hogs=8
+T1 FlightMonitor   P=100  D=100 ms  jobs=   31  C_moy=  6.44 C_max= 30.73  R_moy=   6.44 R_max=  30.73  dépassements=0
+T2 PassengerMon    P=500  D=500 ms  jobs=    7  C_moy= 14.46 C_max= 29.20  R_moy=  14.46 R_max=  29.20  dépassements=0
+T3 AIPredictor     P=spor D=200 ms  jobs=    3  C_moy=  5.33 C_max=  9.96  R_moy=  12.97 R_max=  20.62  dépassements=0
+T4 Decision        P=spor D=100 ms  jobs=    3  C_moy= 18.65 C_max= 20.00  R_moy=  35.98 R_max=  55.99  dépassements=0
+Événement->décision : n=3 moyenne=56.62 ms max=76.62 ms

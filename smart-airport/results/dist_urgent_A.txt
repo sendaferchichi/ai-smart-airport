@@ -1,0 +1,4 @@
+[A] t= 0.323s reçu DECISION #4 flight=TU701,gate=G15,risk=0.806,bus=0,e2e_ms=22.04 | aller-retour A->C->B->C->A = 22.17 ms
+[A] t= 0.335s reçu DECISION #3 flight=TU703,gate=G18,risk=0.670,bus=1,e2e_ms=34.25 | aller-retour A->C->B->C->A = 34.35 ms
+[A] t= 0.341s reçu DECISION #2 flight=TU702,gate=STAND,risk=0.196,bus=1,e2e_ms=40.30 | aller-retour A->C->B->C->A = 40.36 ms
+{"n_sent": 4, "n_recv": 3, "rate": 50, "mean": 32.29266666666667, "p50": 34.349, "p95": 34.349, "max": 40.359}

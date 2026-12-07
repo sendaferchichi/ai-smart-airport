@@ -1,0 +1,5 @@
+(fenêtre lecture->écriture = 0 us)
+    -> double allocation : 5 / 10000 (0.1 %)
+    -> double allocation : 0 / 10000 (0.0 %)
+    -> essais incohérents : 9 / 10000 (0.1 %), sur-allocation : 9
+    -> essais incohérents : 0 / 10000 (0.0 %), sur-allocation : 0

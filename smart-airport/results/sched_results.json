@@ -1,0 +1,330 @@
+{
+ "A": {
+  "U": 0.65,
+  "bound": 0.7797631496846196,
+  "rta_RM": {
+   "T1 Surveillance événements": [
+    5,
+    true
+   ],
+   "T2 Files passagers": [
+    15,
+    true
+   ],
+   "T3 Analyse IA": [
+    40,
+    true
+   ]
+  },
+  "sim": {
+   "RM": {
+    "misses": 0,
+    "resp_max": {
+     "T1 Surveillance événements": 5,
+     "T2 Files passagers": 15,
+     "T3 Analyse IA": 40
+    }
+   },
+   "DM": {
+    "misses": 0,
+    "resp_max": {
+     "T1 Surveillance événements": 5,
+     "T2 Files passagers": 15,
+     "T3 Analyse IA": 40
+    }
+   },
+   "EDF": {
+    "misses": 0,
+    "resp_max": {
+     "T1 Surveillance événements": 5,
+     "T2 Files passagers": 15,
+     "T3 Analyse IA": 40
+    }
+   }
+  }
+ },
+ "B": {
+  "U": 0.7000000000000001,
+  "bound": 0.7568284600108841,
+  "rta_RM": {
+   "T1 Surveillance pistes": [
+    5,
+    true
+   ],
+   "T2 Files passagers": [
+    15,
+    true
+   ],
+   "T4 Alerte critique": [
+    19,
+    false
+   ],
+   "T3 Analyse IA": [
+    49,
+    true
+   ]
+  },
+  "rta_DM": {
+   "T4 Alerte critique": [
+    4,
+    true
+   ],
+   "T1 Surveillance pistes": [
+    9,
+    true
+   ],
+   "T2 Files passagers": [
+    19,
+    true
+   ],
+   "T3 Analyse IA": [
+    49,
+    true
+   ]
+  },
+  "sim": {
+   "RM": {
+    "misses": {
+     "T1 Surveillance pistes": 0,
+     "T2 Files passagers": 0,
+     "T3 Analyse IA": 0,
+     "T4 Alerte critique": 1
+    },
+    "resp_max": {
+     "T1 Surveillance pistes": 5,
+     "T2 Files passagers": 15,
+     "T3 Analyse IA": 49,
+     "T4 Alerte critique": 19
+    }
+   },
+   "DM": {
+    "misses": {
+     "T1 Surveillance pistes": 0,
+     "T2 Files passagers": 0,
+     "T3 Analyse IA": 0,
+     "T4 Alerte critique": 0
+    },
+    "resp_max": {
+     "T1 Surveillance pistes": 9,
+     "T2 Files passagers": 19,
+     "T3 Analyse IA": 49,
+     "T4 Alerte critique": 4
+    }
+   },
+   "EDF": {
+    "misses": {
+     "T1 Surveillance pistes": 0,
+     "T2 Files passagers": 0,
+     "T3 Analyse IA": 0,
+     "T4 Alerte critique": 0
+    },
+    "resp_max": {
+     "T1 Surveillance pistes": 9,
+     "T2 Files passagers": 19,
+     "T3 Analyse IA": 49,
+     "T4 Alerte critique": 4
+    }
+   }
+  }
+ },
+ "load": {
+  "scales": [
+   1.0,
+   1.2,
+   1.4,
+   1.5,
+   1.6,
+   1.8,
+   2.0
+  ],
+  "U": [
+   0.7000000000000001,
+   0.8425,
+   0.985,
+   1.075,
+   1.115,
+   1.2575,
+   1.4000000000000001
+  ],
+  "misses": {
+   "RM": [
+    1,
+    2,
+    4,
+    8,
+    8,
+    9,
+    9
+   ],
+   "DM": [
+    0,
+    0,
+    1,
+    4,
+    4,
+    6,
+    11
+   ],
+   "EDF": [
+    0,
+    0,
+    1,
+    17,
+    23,
+    30,
+    30
+   ]
+  },
+  "per_task": {
+   "RM@1.0": {
+    "T1": 0,
+    "T2": 0,
+    "T3": 0,
+    "T4": 1
+   },
+   "DM@1.0": {
+    "T1": 0,
+    "T2": 0,
+    "T3": 0,
+    "T4": 0
+   },
+   "EDF@1.0": {
+    "T1": 0,
+    "T2": 0,
+    "T3": 0,
+    "T4": 0
+   },
+   "RM@1.2": {
+    "T1": 0,
+    "T2": 0,
+    "T3": 0,
+    "T4": 2
+   },
+   "DM@1.2": {
+    "T1": 0,
+    "T2": 0,
+    "T3": 0,
+    "T4": 0
+   },
+   "EDF@1.2": {
+    "T1": 0,
+    "T2": 0,
+    "T3": 0,
+    "T4": 0
+   },
+   "RM@1.4": {
+    "T1": 0,
+    "T2": 0,
+    "T3": 1,
+    "T4": 3
+   },
+   "DM@1.4": {
+    "T1": 0,
+    "T2": 0,
+    "T3": 1,
+    "T4": 0
+   },
+   "EDF@1.4": {
+    "T1": 1,
+    "T2": 0,
+    "T3": 0,
+    "T4": 0
+   },
+   "RM@1.5": {
+    "T1": 0,
+    "T2": 0,
+    "T3": 4,
+    "T4": 4
+   },
+   "DM@1.5": {
+    "T1": 0,
+    "T2": 0,
+    "T3": 4,
+    "T4": 0
+   },
+   "EDF@1.5": {
+    "T1": 9,
+    "T2": 5,
+    "T3": 2,
+    "T4": 1
+   },
+   "RM@1.6": {
+    "T1": 0,
+    "T2": 0,
+    "T3": 4,
+    "T4": 4
+   },
+   "DM@1.6": {
+    "T1": 0,
+    "T2": 0,
+    "T3": 4,
+    "T4": 0
+   },
+   "EDF@1.6": {
+    "T1": 12,
+    "T2": 6,
+    "T3": 3,
+    "T4": 2
+   },
+   "RM@1.8": {
+    "T1": 0,
+    "T2": 0,
+    "T3": 4,
+    "T4": 5
+   },
+   "DM@1.8": {
+    "T1": 0,
+    "T2": 2,
+    "T3": 4,
+    "T4": 0
+   },
+   "EDF@1.8": {
+    "T1": 16,
+    "T2": 7,
+    "T3": 4,
+    "T4": 3
+   },
+   "RM@2.0": {
+    "T1": 0,
+    "T2": 0,
+    "T3": 4,
+    "T4": 5
+   },
+   "DM@2.0": {
+    "T1": 0,
+    "T2": 7,
+    "T3": 4,
+    "T4": 0
+   },
+   "EDF@2.0": {
+    "T1": 16,
+    "T2": 7,
+    "T3": 4,
+    "T4": 3
+   }
+  }
+ },
+ "burst": {
+  "RM": {
+   "T1": 1,
+   "T2": 0,
+   "T3": 1,
+   "T4": 2,
+   "Rafale": 0
+  },
+  "DM": {
+   "T1": 1,
+   "T2": 0,
+   "T3": 1,
+   "T4": 0,
+   "Rafale": 0
+  },
+  "EDF": {
+   "T1": 1,
+   "T2": 0,
+   "T3": 0,
+   "T4": 0,
+   "Rafale": 2
+  }
+ }
+}

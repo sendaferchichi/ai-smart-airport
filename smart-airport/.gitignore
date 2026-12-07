@@ -1,0 +1,9 @@
+# fichiers compilés (régénérés par make)
+rt/airport_rt
+rt/race
+# Python
+__pycache__/
+*.pyc
+# sorties temporaires
+results/timeline_last.txt
+results/load_C_*.txt

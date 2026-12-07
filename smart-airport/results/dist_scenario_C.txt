@@ -1,0 +1,20 @@
+== AI Smart Airport | ordonnancement décision = IA (risque) | IA = nœud B distant | mode = distribué | burst=0 hogs=0 ==
+   901.73 ms [10h05] T1 file sécurité = 120 personnes
+   901.78 ms [10h05] T1 porte G12 INDISPONIBLE -> état portes mis à jour (section critique)
+   901.78 ms [10h05] T1 détecte TU702 retard 10 min (20 corresp.) [orig=A]
+   901.80 ms [10h05] T1 détecte TU703 retard 25 min (28 corresp.) [orig=A]
+   901.80 ms [10h05] T1 détecte TU701 retard 20 min (35 corresp.) [orig=A]
+   905.26 ms [10h05] T3 IA TU702 : risque correspondance = 5 % (3.31 ms)
+   908.39 ms [10h05] T3 IA TU703 : risque correspondance = 18 % (3.12 ms)
+   911.49 ms [10h05] T3 IA TU701 : risque correspondance = 17 % (3.09 ms)
+   917.65 ms [10h05] T4 DÉCISION TU703 -> porte G15, priorité normale | événement->décision = 80.59 ms
+   923.95 ms [10h05] T4 DÉCISION TU701 -> porte G18, priorité normale | événement->décision = 86.89 ms
+   929.97 ms [10h05] T4 DÉCISION TU702 -> porte STAND + bus, priorité normale | événement->décision = 92.92 ms
+  1005.77 ms [10h05] T2 SURCHARGE sécurité : 120 pax, attente estimée 12 min
+---- statistiques (ms) | politique Linux = SCHED_OTHER ----
+T1 FlightMonitor   P=100  D=100 ms  jobs=   41  C_moy=  1.86 C_max=  9.61  R_moy=   1.86 R_max=   9.61  dépassements=0
+T2 PassengerMon    P=500  D=500 ms  jobs=    8  C_moy=  4.00 C_max=  4.01  R_moy=   4.00 R_max=   4.01  dépassements=0
+T3 AIPredictor     P=spor D=200 ms  jobs=    3  C_moy=  3.18 C_max=  3.31  R_moy=  71.33 R_max=  74.43  dépassements=0
+T4 Decision        P=spor D=100 ms  jobs=    3  C_moy=  6.09 C_max=  6.13  R_moy=  12.36 R_max=  18.48  dépassements=0
+Événement->décision : n=3 moyenne=86.80 ms max=92.92 ms
+État final des portes : G10=TU300 G12=HS G15=TU703 G18=TU701 G20=AF1084 G22=LH331

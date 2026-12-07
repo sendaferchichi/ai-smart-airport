@@ -1,0 +1,10 @@
+0 fixed STAND 41.06 | T4 Rmoy Rmax miss: 18.34 30.41 0 | e2e moy max: 28.98 41.06
+0 ai G15 23.08 | T4 Rmoy Rmax miss: 22.32 30.40 0 | e2e moy max: 33.21 41.27
+10 fixed STAND 44.16 | T4 Rmoy Rmax miss: 39.78 63.22 0 | e2e moy max: 66.76 104.16
+10 ai G15 26.02 | T4 Rmoy Rmax miss: 40.72 66.36 0 | e2e moy max: 67.73 104.22
+20 fixed STAND 44.19 | T4 Rmoy Rmax miss: 57.57 105.24 1 | e2e moy max: 99.77 176.22
+20 ai G15 25.99 | T4 Rmoy Rmax miss: 64.35 138.38 5 | e2e moy max: 106.53 176.24
+40 fixed STAND 44.06 | T4 Rmoy Rmax miss: 94.89 170.67 21 | e2e moy max: 167.11 302.20
+40 ai G15 25.86 | T4 Rmoy Rmax miss: 100.59 258.32 20 | e2e moy max: 172.97 302.07
+80 fixed STAND 45.28 | T4 Rmoy Rmax miss: 168.31 324.17 61 | e2e moy max: 301.27 576.82
+80 ai G15 24.41 | T4 Rmoy Rmax miss: 183.03 522.53 47 | e2e moy max: 314.39 570.72
